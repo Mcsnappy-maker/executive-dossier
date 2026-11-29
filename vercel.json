@@ -1,4 +1,28 @@
 {
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "executive-dossier-kohl.vercel.app"
+        }
+      ],
+      "destination": "https://markohare.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "executive-dossier-kohl.vercel.app"
+        }
+      ],
+      "destination": "https://markohare.vercel.app/:path*",
+      "permanent": true
+    }
+  ],
   "crons": [
     {
       "path": "/api/cron/ingest",
