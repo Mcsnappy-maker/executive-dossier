@@ -59,16 +59,17 @@ const roles = [
   },
   {
     period: '2024 — PRESENT',
-    title: 'Lead Clinical Logistics Driver',
+    title: 'Clinical Logistics Operations Lead (Lead Driver)',
     organisation: 'Sciensus',
     summary:
-      'Safety-critical clinical logistics role operating in a tightly regulated healthcare environment, where accurate, time-critical delivery protects patient care and there is no margin for error.',
+      'A frontline operational leadership role within a highly regulated healthcare environment, combining daily operational coordination, colleague support, regulatory compliance and hands-on clinical logistics delivery. Responsible for supporting safe, reliable and time-critical services where operational decisions directly affect patient care.',
     evidence: [
-      'Maintain current knowledge of relevant legislation, healthcare-logistics regulations, operating procedures and compliance standards through continuous training and professional development.',
-      'Support colleagues to follow legislation, governance controls, safety procedures and service standards consistently across every shift and route.',
-      'Coordinate route cover and shift requirements while completing compliance checks, maintaining audit-ready records and escalating defects or operational risks promptly.',
-      'Help maintain a safe, compliant depot and vehicle fleet through daily checks, defect reporting and close attention to workplace and road safety.',
-      'Bring calm, accountable leadership to frontline pressure, protecting patients, colleagues and the integrity of the clinical supply chain.',
+      'Coordinate daily operational requirements, shift arrangements and route cover to maintain service continuity.',
+      'Provide day-to-day leadership and guidance to colleagues, reinforcing operational procedures, compliance requirements and service standards.',
+      'Complete operational compliance checks, maintain audit-ready records and identify and escalate risks, defects and service issues.',
+      'Support the safe and compliant operation of the depot and vehicle fleet, maintaining high standards of workplace and road safety.',
+      'Maintain up-to-date knowledge of relevant legislation, healthcare regulations and operational procedures through continuous professional development.',
+      'Combine hands-on clinical logistics delivery with practical operational leadership, responding to frontline challenges and maintaining the integrity of the clinical supply chain.',
     ],
   },
   {

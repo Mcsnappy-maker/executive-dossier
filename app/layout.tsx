@@ -4,7 +4,7 @@ import "./globals.css";
 const siteUrl = "https://executive-dossier-kohl.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Mark O'Hare | Third Sector Operations & People Leader",
+  title: "Mark O'Hare | Executive Leadership Dossier",
   description: "Leadership dossier for Mark O'Hare: Scottish third-sector operations, service delivery, people leadership, partnerships, governance and digital improvement.",
   alternates: { canonical: "/" },
   openGraph: {

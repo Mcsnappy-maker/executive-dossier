@@ -85,10 +85,10 @@ role('Founder & Lead - Kelloch','JUL 2024 - PRESENT',
  'Develop workshops and practical guidance covering people development, service design, recruitment and organisational improvement.',
  'Manage digital product delivery, communications, partnerships and day-to-day operations independently.'
 ]);
-role('Lead Clinical Logistics Driver - Sciensus','JUL 2024 - PRESENT',
- 'Safety-critical clinical logistics work in a regulated, time-sensitive healthcare environment.',[
- 'Maintain operating procedures, compliance, safety and reporting requirements, including route cover and shift coordination.',
- 'Carry out checks, documentation and prompt risk escalation, with insight into frontline delivery pressures.'
+role('Clinical Logistics Operations Lead (Lead Driver) - Sciensus','JUL 2024 - PRESENT',
+ 'Frontline operational leadership and hands-on clinical logistics in a regulated healthcare environment.',[
+ 'Coordinate route cover and shift requirements, guide colleagues and support compliance and service continuity.',
+ 'Complete compliance checks, maintain records and escalate operational risks while delivering clinical products safely.'
 ]);
 section('Earlier third-sector and community experience | 2000 - 2020');
 para('Holistic Enterprises Scotland: Founded and led training, employability, wellbeing and youth-development programmes.',{size:8.7});
