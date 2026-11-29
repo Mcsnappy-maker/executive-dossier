@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { readFile, readdir } from 'node:fs/promises';
 import test from 'node:test';
 
 const component = await readFile(
@@ -17,6 +18,14 @@ const globalCss = await readFile(
 const nextConfig = await readFile(
   new URL('../next.config.ts', import.meta.url),
   'utf8',
+);
+const interactiveComponent = await readFile(
+  new URL('../components/InteractiveCVApp.tsx', import.meta.url),
+  'utf8',
+);
+const publicFiles = await readdir(new URL('../public/', import.meta.url));
+const downloadableCv = await readFile(
+  new URL('../public/Mark_OHare_Leadership_CV_2026.pdf', import.meta.url),
 );
 
 test('the static export uses an export-safe image configuration', () => {
@@ -155,16 +164,19 @@ test('closing monogram uses the dossier background and a restrained aligned scal
   assert.match(css, /\.accentBand span\s*\{[^}]*transform:\s*none/s);
 });
 
-test('existing CV destination remains unchanged', () => {
+test('every CV download uses the supplied final PDF with no detailed alternate', () => {
   assert.match(component, /href='\/Mark_OHare_Leadership_CV_2026\.pdf'/);
-  assert.match(component, /href='\/Mark_OHare_CV_2026_V1\.docx'/);
-});
-
-test('both the abbreviated and detailed CV are available from the top navigation', () => {
   assert.match(component, /className=\{styles\.desktopDownloads\}/);
   assert.match(component, /CV PDF/);
-  assert.match(component, /Detailed CV/);
   assert.match(component, /className=\{styles\.overlayDownloads\}/);
+  assert.doesNotMatch(component, /Detailed CV|Mark_OHare_CV_2026_V1\.docx/);
+  assert.match(interactiveComponent, /const downloadHref = "\/Mark_OHare_Leadership_CV_2026\.pdf"/);
+  assert.doesNotMatch(interactiveComponent, /\.docx/);
+  assert.equal(publicFiles.some((file) => file.toLowerCase().endsWith('.docx')), false);
+  assert.equal(
+    createHash('sha256').update(downloadableCv).digest('hex'),
+    '5b4fd7f7616e10675792a17e63a2d77b4b5f8aea338378e18a5fad37e3b83c5c',
+  );
 });
 
 test('the CERT case study links to the verified REALITIES research evidence', () => {

@@ -146,7 +146,7 @@ const navItems = [
   { href: "#contact", label: "Contact" },
 ];
 
-const downloadHref = "/Mark_OHare_CV_2026_V1.docx";
+const downloadHref = "/Mark_OHare_Leadership_CV_2026.pdf";
 
 function BulletList({ items }: { items: string[] }) {
   return (

@@ -123,11 +123,6 @@
   gap: 8px;
 }
 
-.desktopNav .desktopDetailedDownload {
-  padding: 10px 0;
-  color: var(--midnight);
-}
-
 .wordmark {
   position: relative;
   display: inline-flex;
@@ -309,11 +304,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-}
-
-.overlayDetailedDownload {
-  border-color: var(--ivory);
-  background: transparent;
 }
 
 .hero {
@@ -524,8 +514,6 @@
   text-transform: uppercase;
   transition: transform 220ms cubic-bezier(.22,.8,.2,1), background 180ms ease, color 180ms ease;
 }
-
-.secondaryCVAction { margin-top: 2px; }
 
 .primaryAction:hover,
 .primaryAction:focus-visible {

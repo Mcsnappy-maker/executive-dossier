@@ -300,9 +300,6 @@ export function ExecutiveDossierApp() {
             <a className={styles.desktopDownload} href='/Mark_OHare_Leadership_CV_2026.pdf' download>
               CV PDF
             </a>
-            <a className={styles.desktopDetailedDownload} href='/Mark_OHare_CV_2026_V1.docx' download>
-              Detailed CV
-            </a>
           </div>
         </nav>
 
@@ -343,9 +340,6 @@ export function ExecutiveDossierApp() {
         <div className={styles.overlayDownloads} aria-label='CV downloads'>
           <a className={styles.overlayDownload} href='/Mark_OHare_Leadership_CV_2026.pdf' download onClick={() => setMenuOpen(false)}>
             CV PDF
-          </a>
-          <a className={`${styles.overlayDownload} ${styles.overlayDetailedDownload}`} href='/Mark_OHare_CV_2026_V1.docx' download onClick={() => setMenuOpen(false)}>
-            Detailed CV
           </a>
         </div>
       </div>
@@ -391,7 +385,6 @@ export function ExecutiveDossierApp() {
               <a href='tel:07861701490'>07861 701490</a>
               <a href='https://www.linkedin.com/in/mark-o-hare-970433b0' target='_blank' rel='noreferrer'>LinkedIn ↗</a>
               <a className={styles.primaryAction} href='/Mark_OHare_Leadership_CV_2026.pdf' download>Download CV (PDF)</a>
-              <a className={styles.secondaryCVAction} href='/Mark_OHare_CV_2026_V1.docx' download>Download detailed CV (Word)</a>
               <a className={styles.evidenceAction} href='#evidence'>View leadership evidence</a>
             </div>
           </div>
@@ -593,7 +586,6 @@ export function ExecutiveDossierApp() {
         <div className={styles.footerActions} data-reveal>
           <a href='mailto:m.ohare@hotmail.co.uk'>Email Mark</a>
           <a href='/Mark_OHare_Leadership_CV_2026.pdf' download>Download CV (PDF)</a>
-          <a href='/Mark_OHare_CV_2026_V1.docx' download>Detailed CV (Word)</a>
         </div>
         <p className={styles.footerMeta}>Mark O’Hare · North Lanarkshire, Scotland · 2026</p>
       </footer>
