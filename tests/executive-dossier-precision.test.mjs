@@ -175,7 +175,7 @@ test('every CV download uses the supplied final PDF with no detailed alternate',
   assert.equal(publicFiles.some((file) => file.toLowerCase().endsWith('.docx')), false);
   assert.equal(
     createHash('sha256').update(downloadableCv).digest('hex'),
-    '5b4fd7f7616e10675792a17e63a2d77b4b5f8aea338378e18a5fad37e3b83c5c',
+    '64ea45014a2619358746334b4c02a8bc4632681d52adfcd0465101f40c2e6dd7',
   );
 });
 
