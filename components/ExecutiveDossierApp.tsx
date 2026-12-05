@@ -106,6 +106,8 @@ const roles = [
       'Leadership, advisory, facilitation and delivery roles across community development, employability, volunteering, Citizens Advice, justice and youth programmes.',
     evidence: [
       'Established Holistic Enterprises Scotland and designed training, employability, wellbeing and youth-development programmes.',
+      'Holistic Enterprises Scotland evolved from Lanarkshire Drama Academy, which engaged over 100 young people through drama clubs and performing arts activities. Drew on many years of professional acting and theatre experience to develop creative learning and community programmes.',
+      'Worked with Careers Scotland, local authorities, schools and community organisations to deliver creative programmes across Scotland.',
       'Managed the Citizens Advice Bureau Youth Reachout Project for 14–25 year olds, combining advice, advocacy, outreach, workshops and staff and volunteer coordination.',
       'Worked as Regional Support Manager & Training Officer across Citizens Advice bureaux, providing second-tier support on complex advice, adviser training, service development and partnership work.',
       'Delivered prison-based employability, mentoring and personal-development programmes including HM Polmont.',
@@ -121,7 +123,7 @@ const qualifications = [
   { name: 'SVQ Level 4 Advice & Guidance', level: 'Citizens Advice Bureau' },
   { name: 'Complex & Specialist Adviser Training', level: 'Citizens Advice Bureau' },
   { name: 'CAS Specialist Management Training', level: 'Citizens Advice Scotland' },
-  { name: 'HND Community Arts', level: 'HND' },
+  { name: 'HND Community Arts (Acting and Performing within the Community)', level: 'HND' },
   { name: 'Trauma-Informed Practice Facilitator', level: 'Professional' },
   { name: 'Mental Health First Aid Instructor', level: 'Instructor' },
 ];
