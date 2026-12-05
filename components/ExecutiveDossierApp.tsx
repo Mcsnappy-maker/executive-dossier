@@ -364,7 +364,7 @@ export function ExecutiveDossierApp() {
 
           <figure className={styles.heroPortrait}>
             <div className={styles.heroPortraitFrame}>
-              <Image src='/mark-ohare-headshot.png' alt='Mark O’Hare' width={720} height={920} sizes='(max-width: 720px) 68vw, 320px' priority />
+              <Image src='/mark-ohare-headshot.webp' alt='Mark O’Hare' width={720} height={920} sizes='(max-width: 720px) 68vw, 320px' priority />
             </div>
             <figcaption>
               <span>North Lanarkshire · Scotland</span>
